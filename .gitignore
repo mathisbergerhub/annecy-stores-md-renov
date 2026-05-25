@@ -47,3 +47,5 @@ dist
 
 # Vercel
 .vercel/
+
+.vercel
